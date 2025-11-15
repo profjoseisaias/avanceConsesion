@@ -1,0 +1,28 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DealerPuebla - @ViewBag.Title </title>
+    <link href="~/estilos/user/iniciodesing.css" rel="stylesheet" />
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="navbar-menu">
+                <li><a href="@Url.Action("Inicio", "User")">Inicio</a></li>
+                <li><a href="@Url.Action("ComprarAutos", "User")">Comprar Autos</a></li>
+                <li><a href="@Url.Action("MisPedidos", "User")">Pedidos</a></li>
+                <li><a href="@Url.Action("MiCuenta", "User")">Mi cuenta</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container-gral">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

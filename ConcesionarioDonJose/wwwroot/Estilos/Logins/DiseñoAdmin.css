@@ -1,0 +1,93 @@
+﻿body {
+    background-image: url('../Imgs/Login/AdminAutos.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+::selection {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/*Diseño general de contenedores*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body, html {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.login-container {
+    position: relative;
+    width: 500px;
+    padding: 50px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    height: 400px;
+}
+
+    .login-container h2 {
+        margin-bottom: 20px;
+        color: #fff;
+    }
+
+    .login-container input {
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 5px;
+        background: rgba(255, 255, 255, 0.2);
+        color: #fff;
+        font-size: 16px;
+    }
+
+        .login-container input::placeholder {
+            color: #fff; /* Cambia este color según tus preferencias */
+            font-size: 16px; /* También puedes ajustar el tamaño de la fuente */
+            font-weight: bold;
+        }
+
+    .login-container button {
+        margin-top: 40px;
+        width: 100%;
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        background: gray;
+        color: #fff;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+        .login-container button:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+
+
+
+
+
+
+.register-link {
+    display: block;
+    margin-top: 20px;
+    color: #fff;
+    text-decoration: none;
+}
+
+    .register-link:hover {
+        text-decoration: underline;
+    }

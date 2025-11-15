@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\views\\logins\\loginuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:views\\logins\\loginuser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\wwwroot\\estilos\\user\\iniciodesing.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:wwwroot\\estilos\\user\\iniciodesing.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\wwwroot\\estilos\\logins\\dise\u00F1oadmin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:wwwroot\\estilos\\logins\\dise\u00F1oadmin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\wwwroot\\estilos\\logins\\dise\u00F1o.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:wwwroot\\estilos\\logins\\dise\u00F1o.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\controllers\\loginscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:controllers\\loginscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\views\\user\\mispedidos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:views\\user\\mispedidos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\views\\user\\micuenta.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:views\\user\\micuenta.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\views\\user\\inicio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:views\\user\\inicio.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\views\\user\\comprarautos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:views\\user\\comprarautos.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\views\\logins\\registeruser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:views\\logins\\registeruser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\views\\logins\\loginadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:views\\logins\\loginadmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\views\\shared\\masterloginpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:views\\shared\\masterloginpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\views\\shared\\masterpageprincipal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:views\\shared\\masterpageprincipal.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|d:\\ico\\presentaciones\\dsr\\4. desarrollo web inteligente\\semana 4\\concesionariodonjose\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DA8F6307-5625-4AB3-A061-D86B8415173F}|ConcesionarioDonJose.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T23:09:11.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T22:59:24.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InicioDesing.css",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\wwwroot\\Estilos\\User\\InicioDesing.css",
+              "RelativeDocumentMoniker": "wwwroot\\Estilos\\User\\InicioDesing.css",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\wwwroot\\Estilos\\User\\InicioDesing.css",
+              "RelativeToolTip": "wwwroot\\Estilos\\User\\InicioDesing.css",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-14T22:58:49.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dise\u00F1oAdmin.css",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\wwwroot\\Estilos\\Logins\\Dise\u00F1oAdmin.css",
+              "RelativeDocumentMoniker": "wwwroot\\Estilos\\Logins\\Dise\u00F1oAdmin.css",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\wwwroot\\Estilos\\Logins\\Dise\u00F1oAdmin.css",
+              "RelativeToolTip": "wwwroot\\Estilos\\Logins\\Dise\u00F1oAdmin.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-14T22:58:06.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dise\u00F1o.css",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\wwwroot\\Estilos\\Logins\\Dise\u00F1o.css",
+              "RelativeDocumentMoniker": "wwwroot\\Estilos\\Logins\\Dise\u00F1o.css",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\wwwroot\\Estilos\\Logins\\Dise\u00F1o.css",
+              "RelativeToolTip": "wwwroot\\Estilos\\Logins\\Dise\u00F1o.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-14T22:57:14.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T22:56:29.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginsController.cs",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Controllers\\LoginsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoginsController.cs",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Controllers\\LoginsController.cs",
+              "RelativeToolTip": "Controllers\\LoginsController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T22:55:23.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MisPedidos.cshtml",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\User\\MisPedidos.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\MisPedidos.cshtml",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\User\\MisPedidos.cshtml",
+              "RelativeToolTip": "Views\\User\\MisPedidos.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T22:54:53.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MiCuenta.cshtml",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\User\\MiCuenta.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\MiCuenta.cshtml",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\User\\MiCuenta.cshtml",
+              "RelativeToolTip": "Views\\User\\MiCuenta.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T22:54:36.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Inicio.cshtml",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\User\\Inicio.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Inicio.cshtml",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\User\\Inicio.cshtml",
+              "RelativeToolTip": "Views\\User\\Inicio.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T22:54:00.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ComprarAutos.cshtml",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\User\\ComprarAutos.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\ComprarAutos.cshtml",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\User\\ComprarAutos.cshtml",
+              "RelativeToolTip": "Views\\User\\ComprarAutos.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T22:53:34.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegisterUser.cshtml",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\Logins\\RegisterUser.cshtml",
+              "RelativeDocumentMoniker": "Views\\Logins\\RegisterUser.cshtml",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\Logins\\RegisterUser.cshtml",
+              "RelativeToolTip": "Views\\Logins\\RegisterUser.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T22:53:22.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginUser.cshtml",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\Logins\\LoginUser.cshtml",
+              "RelativeDocumentMoniker": "Views\\Logins\\LoginUser.cshtml",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\Logins\\LoginUser.cshtml",
+              "RelativeToolTip": "Views\\Logins\\LoginUser.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T22:53:13.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginAdmin.cshtml",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\Logins\\LoginAdmin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Logins\\LoginAdmin.cshtml",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\Logins\\LoginAdmin.cshtml",
+              "RelativeToolTip": "Views\\Logins\\LoginAdmin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T22:53:08.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MasterLoginPage.cshtml",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\Shared\\MasterLoginPage.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\MasterLoginPage.cshtml",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\Shared\\MasterLoginPage.cshtml",
+              "RelativeToolTip": "Views\\Shared\\MasterLoginPage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T22:52:49.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MasterPagePrincipal.cshtml",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\Shared\\MasterPagePrincipal.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\MasterPagePrincipal.cshtml",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\Shared\\MasterPagePrincipal.cshtml",
+              "RelativeToolTip": "Views\\Shared\\MasterPagePrincipal.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T22:52:37.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-14T22:52:16.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\ICO\\Presentaciones\\DSR\\4. Desarrollo Web Inteligente\\Semana 4\\ConcesionarioDonJose\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T20:01:25.815Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

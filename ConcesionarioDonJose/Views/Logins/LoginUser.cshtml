@@ -1,0 +1,18 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    Layout = "MasterLoginPage";
+    ViewBag.Title = "Iniciar Sesion";
+}
+
+<div class="login-container">
+    <h2>Iniciar Sesión</h2>
+    <form>
+        <input type="text" placeholder="Usuario" required>
+        <input type="password" placeholder="Contraseña" required>
+
+        <button type="submit">Iniciar</button>
+    </form>
+    <a href="@Url.Action("RegisterUser", "Logins")" class="register-link">No tengo cuenta, registrarme</a>
+</div>
